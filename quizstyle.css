@@ -1,0 +1,102 @@
+/* Reset and base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fcefee, #d1fdff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-box {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 25px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quiz-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+h2 {
+    color: #ff6f91;
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+p {
+    color: #555;
+    font-size: 18px;
+    margin: 15px 0 5px;
+}
+
+input[type="radio"] {
+    margin-right: 8px;
+    transform: scale(1.2);
+    cursor: pointer;
+}
+
+span {
+    font-size: 17px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    background: #ffb6b9;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255,182,185,0.4);
+}
+
+button:hover {
+    transform: translateY(-3px) scale(1.03);
+    background: #ff8fa3;
+    box-shadow: 0 10px 25px rgba(255,143,163,0.4);
+}
+
+#score {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+a.logout {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #9bf6ff;
+    color: #333;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(155,246,255,0.4);
+}
+
+a.logout:hover {
+    background: #53e0ff;
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(83,224,255,0.4);
+}
+
+/* Correct answer styling will be applied via JS */

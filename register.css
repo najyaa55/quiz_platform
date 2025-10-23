@@ -1,0 +1,91 @@
+/* Body setup */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background:linear-gradient(120deg, #fddb92, #d1fdff);
+    
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glassy container */
+.register-container {
+    background: rgba(255, 255, 255, 0.3); /* slightly transparent white */
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 350px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    text-align: center;
+}
+
+/* Header */
+.register-container h2 {
+    margin-bottom: 25px;
+    color: #ff6f91; /* soft pink */
+    font-weight: 600;
+    font-size: 24px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Form labels */
+label {
+    color: #ff6f91;
+    font-size: 14px;
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.8);
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 15px;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff9ebd, #ff6f91); /* pink gradient */
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #ff6f91, #ff9ebd);
+}
+
+/* Footer link */
+p {
+    margin-top: 20px;
+    color: #ff6f91;
+    font-size: 14px;
+}
+
+p a {
+    color: #ff6f91;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+p a:hover {
+    text-decoration: underline;
+}

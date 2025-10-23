@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>History & Culture Quiz</title>
+  <link rel="stylesheet" href="quizstyle.css">
+</head>
+
+<body>
+  <div class="quiz-box">
+    <h2>History & Culture Quiz</h2>
+
+    <p>1. Who was the first Emperor of India’s Maurya Dynasty?</p>
+    <input type="radio" name="q1" value="a"> <span id="q1a">Ashoka</span><br>
+    <input type="radio" name="q1" value="b"> <span id="q1b">Chandragupta Maurya</span><br>
+    <input type="radio" name="q1" value="c"> <span id="q1c">Bindusara</span><br>
+    <div id="ans1"></div>
+
+    <p>2. The Taj Mahal was built by which Mughal emperor?</p>
+    <input type="radio" name="q2" value="a"> <span id="q2a">Akbar</span><br>
+    <input type="radio" name="q2" value="b"> <span id="q2b">Shah Jahan</span><br>
+    <input type="radio" name="q2" value="c"> <span id="q2c">Aurangzeb</span><br>
+    <div id="ans2"></div>
+
+    <p>3. Where did the ancient Indus Valley Civilization develop?</p>
+    <input type="radio" name="q3" value="a"> <span id="q3a">Ganga Plains</span><br>
+    <input type="radio" name="q3" value="b"> <span id="q3b">Indus River Basin</span><br>
+    <input type="radio" name="q3" value="c"> <span id="q3c">Deccan Plateau</span><br>
+    <div id="ans3"></div>
+
+    <p>4. Who is known as the Father of the Indian Nation?</p>
+    <input type="radio" name="q4" value="a"> <span id="q4a">Mahatma Gandhi</span><br>
+    <input type="radio" name="q4" value="b"> <span id="q4b">Jawaharlal Nehru</span><br>
+    <input type="radio" name="q4" value="c"> <span id="q4c">Subhas Chandra Bose</span><br>
+    <div id="ans4"></div>
+
+    <p>5. What was the main language of the Mughal court?</p>
+    <input type="radio" name="q5" value="a"> <span id="q5a">Urdu</span><br>
+    <input type="radio" name="q5" value="b"> <span id="q5b">Persian</span><br>
+    <input type="radio" name="q5" value="c"> <span id="q5c">Hindi</span><br>
+    <div id="ans5"></div>
+
+    <p>6. In which year did India gain independence?</p>
+    <input type="radio" name="q6" value="a"> <span id="q6a">1947</span><br>
+    <input type="radio" name="q6" value="b"> <span id="q6b">1950</span><br>
+    <input type="radio" name="q6" value="c"> <span id="q6c">1935</span><br>
+    <div id="ans6"></div>
+
+    <p>7. What festival is known as the Festival of Lights?</p>
+    <input type="radio" name="q7" value="a"> <span id="q7a">Holi</span><br>
+    <input type="radio" name="q7" value="b"> <span id="q7b">Diwali</span><br>
+    <input type="radio" name="q7" value="c"> <span id="q7c">Navratri</span><br>
+    <div id="ans7"></div>
+
+    <p>8. Which dance form originated in Tamil Nadu?</p>
+    <input type="radio" name="q8" value="a"> <span id="q8a">Kathakali</span><br>
+    <input type="radio" name="q8" value="b"> <span id="q8b">Bharatanatyam</span><br>
+    <input type="radio" name="q8" value="c"> <span id="q8c">Odissi</span><br>
+    <div id="ans8"></div>
+
+    <p>9. Who wrote the Indian national anthem?</p>
+    <input type="radio" name="q9" value="a"> <span id="q9a">Rabindranath Tagore</span><br>
+    <input type="radio" name="q9" value="b"> <span id="q9b">Bankim Chandra Chatterjee</span><br>
+    <input type="radio" name="q9" value="c"> <span id="q9c">Sarojini Naidu</span><br>
+    <div id="ans9"></div>
+
+    <p>10. The Great Wall of China was primarily built for what purpose?</p>
+    <input type="radio" name="q10" value="a"> <span id="q10a">Trade route</span><br>
+    <input type="radio" name="q10" value="b"> <span id="q10b">Defense from invasions</span><br>
+    <input type="radio" name="q10" value="c"> <span id="q10c">Tourism</span><br>
+    <div id="ans10"></div>
+
+    <br>
+    <button onclick="checkAnswers()">Submit</button>
+    <h3 id="score"></h3>
+    <a href="home.php" class="logout">Home</a>
+  </div>
+
+  <script>
+    let submitted = false;
+    function checkAnswers() {
+      if (submitted) { alert("You can't edit after submitting!"); return; }
+      let score = 0;
+
+      if (document.getElementsByName("q1")[1].checked) { document.getElementById("q1b").style.color = "green"; score++; } else { ans1.innerHTML = "Correct: Chandragupta Maurya"; }
+      if (document.getElementsByName("q2")[1].checked) { document.getElementById("q2b").style.color = "green"; score++; } else { ans2.innerHTML = "Correct: Shah Jahan"; }
+      if (document.getElementsByName("q3")[1].checked) { document.getElementById("q3b").style.color = "green"; score++; } else { ans3.innerHTML = "Correct: Indus River Basin"; }
+      if (document.getElementsByName("q4")[0].checked) { document.getElementById("q4a").style.color = "green"; score++; } else { ans4.innerHTML = "Correct: Mahatma Gandhi"; }
+      if (document.getElementsByName("q5")[1].checked) { document.getElementById("q5b").style.color = "green"; score++; } else { ans5.innerHTML = "Correct: Persian"; }
+      if (document.getElementsByName("q6")[0].checked) { document.getElementById("q6a").style.color = "green"; score++; } else { ans6.innerHTML = "Correct: 1947"; }
+      if (document.getElementsByName("q7")[1].checked) { document.getElementById("q7b").style.color = "green"; score++; } else { ans7.innerHTML = "Correct: Diwali"; }
+      if (document.getElementsByName("q8")[1].checked) { document.getElementById("q8b").style.color = "green"; score++; } else { ans8.innerHTML = "Correct: Bharatanatyam"; }
+      if (document.getElementsByName("q9")[0].checked) { document.getElementById("q9a").style.color = "green"; score++; } else { ans9.innerHTML = "Correct: Rabindranath Tagore"; }
+      if (document.getElementsByName("q10")[1].checked) { document.getElementById("q10b").style.color = "green"; score++; } else { ans10.innerHTML = "Correct: Defense from invasions"; }
+
+      document.getElementById("score").innerHTML = "Your Score: " + score + "/10";
+      submitted = true;
+    }
+  </script>
+</body>
+</html>

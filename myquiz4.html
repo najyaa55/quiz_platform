@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Geography Quiz</title>
+  <link rel="stylesheet" href="quizstyle.css">
+</head>
+
+<body>
+  <div class="quiz-box">
+    <h2>Geography Quiz</h2>
+
+    <p>1. What is the largest continent in the world?</p>
+    <input type="radio" name="q1" value="a"> <span id="q1a">Africa</span><br>
+    <input type="radio" name="q1" value="b"> <span id="q1b">Asia</span><br>
+    <input type="radio" name="q1" value="c"> <span id="q1c">Europe</span><br>
+    <div id="ans1"></div>
+
+    <p>2. Which is the longest river in the world?</p>
+    <input type="radio" name="q2" value="a"> <span id="q2a">Nile</span><br>
+    <input type="radio" name="q2" value="b"> <span id="q2b">Amazon</span><br>
+    <input type="radio" name="q2" value="c"> <span id="q2c">Yangtze</span><br>
+    <div id="ans2"></div>
+
+    <p>3. What is the capital city of Canada?</p>
+    <input type="radio" name="q3" value="a"> <span id="q3a">Toronto</span><br>
+    <input type="radio" name="q3" value="b"> <span id="q3b">Vancouver</span><br>
+    <input type="radio" name="q3" value="c"> <span id="q3c">Ottawa</span><br>
+    <div id="ans3"></div>
+
+    <p>4. Mount Everest lies between which two countries?</p>
+    <input type="radio" name="q4" value="a"> <span id="q4a">India and China</span><br>
+    <input type="radio" name="q4" value="b"> <span id="q4b">Nepal and China</span><br>
+    <input type="radio" name="q4" value="c"> <span id="q4c">Bhutan and Nepal</span><br>
+    <div id="ans4"></div>
+
+    <p>5. Which ocean is the largest?</p>
+    <input type="radio" name="q5" value="a"> <span id="q5a">Atlantic Ocean</span><br>
+    <input type="radio" name="q5" value="b"> <span id="q5b">Indian Ocean</span><br>
+    <input type="radio" name="q5" value="c"> <span id="q5c">Pacific Ocean</span><br>
+    <div id="ans5"></div>
+
+    <p>6. Which desert is the largest in the world?</p>
+    <input type="radio" name="q6" value="a"> <span id="q6a">Sahara Desert</span><br>
+    <input type="radio" name="q6" value="b"> <span id="q6b">Arabian Desert</span><br>
+    <input type="radio" name="q6" value="c"> <span id="q6c">Gobi Desert</span><br>
+    <div id="ans6"></div>
+
+    <p>7. Which country has the most islands in the world?</p>
+    <input type="radio" name="q7" value="a"> <span id="q7a">Sweden</span><br>
+    <input type="radio" name="q7" value="b"> <span id="q7b">Indonesia</span><br>
+    <input type="radio" name="q7" value="c"> <span id="q7c">Philippines</span><br>
+    <div id="ans7"></div>
+
+    <p>8. What is the smallest country in the world?</p>
+    <input type="radio" name="q8" value="a"> <span id="q8a">Vatican City</span><br>
+    <input type="radio" name="q8" value="b"> <span id="q8b">Monaco</span><br>
+    <input type="radio" name="q8" value="c"> <span id="q8c">San Marino</span><br>
+    <div id="ans8"></div>
+
+    <p>9. Which mountain range separates Europe and Asia?</p>
+    <input type="radio" name="q9" value="a"> <span id="q9a">Andes</span><br>
+    <input type="radio" name="q9" value="b"> <span id="q9b">Ural Mountains</span><br>
+    <input type="radio" name="q9" value="c"> <span id="q9c">Alps</span><br>
+    <div id="ans9"></div>
+
+    <p>10. Which country is known as the “Land of the Rising Sun”?</p>
+    <input type="radio" name="q10" value="a"> <span id="q10a">China</span><br>
+    <input type="radio" name="q10" value="b"> <span id="q10b">Japan</span><br>
+    <input type="radio" name="q10" value="c"> <span id="q10c">Thailand</span><br>
+    <div id="ans10"></div>
+
+    <br>
+    <button onclick="checkAnswers()">Submit</button>
+    <h3 id="score"></h3>
+    <a href="home.php" class="logout">Home</a>
+  </div>
+
+  <script>
+    let submitted = false;
+    function checkAnswers() {
+      if (submitted) { alert("You can't edit after submitting!"); return; }
+      let score = 0;
+
+      if (document.getElementsByName("q1")[1].checked) { document.getElementById("q1b").style.color = "green"; score++; } else { ans1.innerHTML = "Correct: Asia"; }
+      if (document.getElementsByName("q2")[0].checked) { document.getElementById("q2a").style.color = "green"; score++; } else { ans2.innerHTML = "Correct: Nile"; }
+      if (document.getElementsByName("q3")[2].checked) { document.getElementById("q3c").style.color = "green"; score++; } else { ans3.innerHTML = "Correct: Ottawa"; }
+      if (document.getElementsByName("q4")[1].checked) { document.getElementById("q4b").style.color = "green"; score++; } else { ans4.innerHTML = "Correct: Nepal and China"; }
+      if (document.getElementsByName("q5")[2].checked) { document.getElementById("q5c").style.color = "green"; score++; } else { ans5.innerHTML = "Correct: Pacific Ocean"; }
+      if (document.getElementsByName("q6")[0].checked) { document.getElementById("q6a").style.color = "green"; score++; } else { ans6.innerHTML = "Correct: Sahara Desert"; }
+      if (document.getElementsByName("q7")[0].checked) { document.getElementById("q7a").style.color = "green"; score++; } else { ans7.innerHTML = "Correct: Sweden"; }
+      if (document.getElementsByName("q8")[0].checked) { document.getElementById("q8a").style.color = "green"; score++; } else { ans8.innerHTML = "Correct: Vatican City"; }
+      if (document.getElementsByName("q9")[1].checked) { document.getElementById("q9b").style.color = "green"; score++; } else { ans9.innerHTML = "Correct: Ural Mountains"; }
+      if (document.getElementsByName("q10")[1].checked) { document.getElementById("q10b").style.color = "green"; score++; } else { ans10.innerHTML = "Correct: Japan"; }
+
+      document.getElementById("score").innerHTML = "Your Score: " + score + "/10";
+      submitted = true;
+    }
+  </script>
+</body>
+</html>

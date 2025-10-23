@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Sports Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="quiz-box">
+    <h2>Sports Quiz</h2>
+
+    <!-- Question 1 -->
+    <p>1. How many players are there in a football (soccer) team on the field?</p>
+    <input type="radio" name="q1" value="a"> <span id="q1a">9</span><br>
+    <input type="radio" name="q1" value="b"> <span id="q1b">10</span><br>
+    <input type="radio" name="q1" value="c"> <span id="q1c">11</span><br>
+    <div id="ans1"></div>
+
+    <!-- Question 2 -->
+    <p>2. Who has won the most Olympic gold medals?</p>
+    <input type="radio" name="q2" value="a"> <span id="q2a">Usain Bolt</span><br>
+    <input type="radio" name="q2" value="b"> <span id="q2b">Michael Phelps</span><br>
+    <input type="radio" name="q2" value="c"> <span id="q2c">Carl Lewis</span><br>
+    <div id="ans2"></div>
+
+    <!-- Question 3 -->
+    <p>3. Which country won the FIFA World Cup in 2022?</p>
+    <input type="radio" name="q3" value="a"> <span id="q3a">France</span><br>
+    <input type="radio" name="q3" value="b"> <span id="q3b">Argentina</span><br>
+    <input type="radio" name="q3" value="c"> <span id="q3c">Brazil</span><br>
+    <div id="ans3"></div>
+
+    <!-- Question 4 -->
+    <p>4. What sport uses a shuttlecock?</p>
+    <input type="radio" name="q4" value="a"> <span id="q4a">Badminton</span><br>
+    <input type="radio" name="q4" value="b"> <span id="q4b">Tennis</span><br>
+    <input type="radio" name="q4" value="c"> <span id="q4c">Squash</span><br>
+    <div id="ans4"></div>
+
+    <!-- Question 5 -->
+    <p>5. In cricket, how many runs are scored for a boundary hit along the ground?</p>
+    <input type="radio" name="q5" value="a"> <span id="q5a">4</span><br>
+    <input type="radio" name="q5" value="b"> <span id="q5b">6</span><br>
+    <input type="radio" name="q5" value="c"> <span id="q5c">2</span><br>
+    <div id="ans5"></div>
+
+    <!-- Question 6 -->
+    <p>6. Who is known as the “King of Football”?</p>
+    <input type="radio" name="q6" value="a"> <span id="q6a">Lionel Messi</span><br>
+    <input type="radio" name="q6" value="b"> <span id="q6b">Cristiano Ronaldo</span><br>
+    <input type="radio" name="q6" value="c"> <span id="q6c">Pelé</span><br>
+    <div id="ans6"></div>
+
+    <!-- Question 7 -->
+    <p>7. How long is a marathon race?</p>
+    <input type="radio" name="q7" value="a"> <span id="q7a">26.2 miles</span><br>
+    <input type="radio" name="q7" value="b"> <span id="q7b">21.1 miles</span><br>
+    <input type="radio" name="q7" value="c"> <span id="q7c">30 miles</span><br>
+    <div id="ans7"></div>
+
+    <!-- Question 8 -->
+    <p>8. Which sport is known as the “gentleman’s game”?</p>
+    <input type="radio" name="q8" value="a"> <span id="q8a">Golf</span><br>
+    <input type="radio" name="q8" value="b"> <span id="q8b">Cricket</span><br>
+    <input type="radio" name="q8" value="c"> <span id="q8c">Tennis</span><br>
+    <div id="ans8"></div>
+
+    <!-- Question 9 -->
+    <p>9. What is the national sport of Japan?</p>
+    <input type="radio" name="q9" value="a"> <span id="q9a">Judo</span><br>
+    <input type="radio" name="q9" value="b"> <span id="q9b">Sumo Wrestling</span><br>
+    <input type="radio" name="q9" value="c"> <span id="q9c">Karate</span><br>
+    <div id="ans9"></div>
+
+    <!-- Question 10 -->
+    <p>10. Who holds the record for the most Grand Slam tennis titles?</p>
+    <input type="radio" name="q10" value="a"> <span id="q10a">Roger Federer</span><br>
+    <input type="radio" name="q10" value="b"> <span id="q10b">Rafael Nadal</span><br>
+    <input type="radio" name="q10" value="c"> <span id="q10c">Novak Djokovic</span><br>
+    <div id="ans10"></div>
+
+    <br>
+    <button onclick="checkAnswers()">Submit</button>
+    <h3 id="score"></h3>
+    <a href="home.php" class="logout">Home</a>
+  </div>
+
+  <script>
+    let submitted = false;
+    function checkAnswers() {
+      if (submitted) {
+        alert("You can't edit after submitting!");
+        return;
+      }
+
+      let score = 0;
+
+      // Q1
+      let q1 = document.getElementsByName("q1");
+      let ans1 = document.getElementById("ans1");
+      ans1.innerHTML = "";
+      if (q1[2].checked) { document.getElementById("q1c").style.color = "green"; document.getElementById("q1c").style.fontWeight = "bold"; score++; }
+      else { ans1.innerHTML = "Correct answer: 11"; }
+
+      // Q2
+      let q2 = document.getElementsByName("q2");
+      let ans2 = document.getElementById("ans2");
+      ans2.innerHTML = "";
+      if (q2[1].checked) { document.getElementById("q2b").style.color = "green"; document.getElementById("q2b").style.fontWeight = "bold"; score++; }
+      else { ans2.innerHTML = "Correct answer: Michael Phelps"; }
+
+      // Q3
+      let q3 = document.getElementsByName("q3");
+      let ans3 = document.getElementById("ans3");
+      ans3.innerHTML = "";
+      if (q3[1].checked) { document.getElementById("q3b").style.color = "green"; document.getElementById("q3b").style.fontWeight = "bold"; score++; }
+      else { ans3.innerHTML = "Correct answer: Argentina"; }
+
+      // Q4
+      let q4 = document.getElementsByName("q4");
+      let ans4 = document.getElementById("ans4");
+      ans4.innerHTML = "";
+      if (q4[0].checked) { document.getElementById("q4a").style.color = "green"; document.getElementById("q4a").style.fontWeight = "bold"; score++; }
+      else { ans4.innerHTML = "Correct answer: Badminton"; }
+
+      // Q5
+      let q5 = document.getElementsByName("q5");
+      let ans5 = document.getElementById("ans5");
+      ans5.innerHTML = "";
+      if (q5[0].checked) { document.getElementById("q5a").style.color = "green"; document.getElementById("q5a").style.fontWeight = "bold"; score++; }
+      else { ans5.innerHTML = "Correct answer: 4"; }
+
+      // Q6
+      let q6 = document.getElementsByName("q6");
+      let ans6 = document.getElementById("ans6");
+      ans6.innerHTML = "";
+      if (q6[2].checked) { document.getElementById("q6c").style.color = "green"; document.getElementById("q6c").style.fontWeight = "bold"; score++; }
+      else { ans6.innerHTML = "Correct answer: Pelé"; }
+
+      // Q7
+      let q7 = document.getElementsByName("q7");
+      let ans7 = document.getElementById("ans7");
+      ans7.innerHTML = "";
+      if (q7[0].checked) { document.getElementById("q7a").style.color = "green"; document.getElementById("q7a").style.fontWeight = "bold"; score++; }
+      else { ans7.innerHTML = "Correct answer: 26.2 miles"; }
+
+      // Q8
+      let q8 = document.getElementsByName("q8");
+      let ans8 = document.getElementById("ans8");
+      ans8.innerHTML = "";
+      if (q8[1].checked) { document.getElementById("q8b").style.color = "green"; document.getElementById("q8b").style.fontWeight = "bold"; score++; }
+      else { ans8.innerHTML = "Correct answer: Cricket"; }
+
+      // Q9
+      let q9 = document.getElementsByName("q9");
+      let ans9 = document.getElementById("ans9");
+      ans9.innerHTML = "";
+      if (q9[1].checked) { document.getElementById("q9b").style.color = "green"; document.getElementById("q9b").style.fontWeight = "bold"; score++; }
+      else { ans9.innerHTML = "Correct answer: Sumo Wrestling"; }
+
+      // Q10
+      let q10 = document.getElementsByName("q10");
+      let ans10 = document.getElementById("ans10");
+      ans10.innerHTML = "";
+      if (q10[2].checked) { document.getElementById("q10c").style.color = "green"; document.getElementById("q10c").style.fontWeight = "bold"; score++; }
+      else { ans10.innerHTML = "Correct answer: Novak Djokovic"; }
+
+      document.getElementById("score").innerHTML = "Your Score: " + score + "/10";
+      submitted = true;
+    }
+  </script>
+</body>
+
+</html>

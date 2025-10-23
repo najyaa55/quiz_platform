@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Science & Technology Quiz</title>
+  <link rel="stylesheet" href="quizstyle.css">
+</head>
+
+<body>
+  <div class="quiz-box">
+    <h2>Science & Technology Quiz </h2>
+
+    <!-- Question 1 -->
+    <p>1. What is the chemical symbol for water?</p>
+    <input type="radio" name="q1" value="a"> <span id="q1a">O₂</span><br>
+    <input type="radio" name="q1" value="b"> <span id="q1b">CO₂</span><br>
+    <input type="radio" name="q1" value="c"> <span id="q1c">H₂O</span><br>
+    <div id="ans1"></div>
+
+    <!-- Question 2 -->
+    <p>2. Who developed the theory of relativity?</p>
+    <input type="radio" name="q2" value="a"> <span id="q2a">Isaac Newton</span><br>
+    <input type="radio" name="q2" value="b"> <span id="q2b">Albert Einstein</span><br>
+    <input type="radio" name="q2" value="c"> <span id="q2c">Galileo Galilei</span><br>
+    <div id="ans2"></div>
+
+    <!-- Question 3 -->
+    <p>3. Which planet has the most moons?</p>
+    <input type="radio" name="q3" value="a"> <span id="q3a">Jupiter</span><br>
+    <input type="radio" name="q3" value="b"> <span id="q3b">Saturn</span><br>
+    <input type="radio" name="q3" value="c"> <span id="q3c">Neptune</span><br>
+    <div id="ans3"></div>
+
+    <!-- Question 4 -->
+    <p>4. What part of the human body controls movement and balance?</p>
+    <input type="radio" name="q4" value="a"> <span id="q4a">Liver</span><br>
+    <input type="radio" name="q4" value="b"> <span id="q4b">Cerebellum</span><br>
+    <input type="radio" name="q4" value="c"> <span id="q4c">Heart</span><br>
+    <div id="ans4"></div>
+
+    <!-- Question 5 -->
+    <p>5. What is the speed of light?</p>
+    <input type="radio" name="q5" value="a"> <span id="q5a">300,000 km/s</span><br>
+    <input type="radio" name="q5" value="b"> <span id="q5b">150,000 km/s</span><br>
+    <input type="radio" name="q5" value="c"> <span id="q5c">450,000 km/s</span><br>
+    <div id="ans5"></div>
+
+    <!-- Question 6 -->
+    <p>6. Who invented the telephone?</p>
+    <input type="radio" name="q6" value="a"> <span id="q6a">Alexander Graham Bell</span><br>
+    <input type="radio" name="q6" value="b"> <span id="q6b">Thomas Edison</span><br>
+    <input type="radio" name="q6" value="c"> <span id="q6c">Nikola Tesla</span><br>
+    <div id="ans6"></div>
+
+    <!-- Question 7 -->
+    <p>7. Which gas do humans exhale?</p>
+    <input type="radio" name="q7" value="a"> <span id="q7a">Oxygen</span><br>
+    <input type="radio" name="q7" value="b"> <span id="q7b">Carbon Dioxide</span><br>
+    <input type="radio" name="q7" value="c"> <span id="q7c">Nitrogen</span><br>
+    <div id="ans7"></div>
+
+    <!-- Question 8 -->
+    <p>8. What is the powerhouse of the cell?</p>
+    <input type="radio" name="q8" value="a"> <span id="q8a">Ribosome</span><br>
+    <input type="radio" name="q8" value="b"> <span id="q8b">Nucleus</span><br>
+    <input type="radio" name="q8" value="c"> <span id="q8c">Mitochondria</span><br>
+    <div id="ans8"></div>
+
+    <!-- Question 9 -->
+    <p>9. Which programming language is used to style web pages?</p>
+    <input type="radio" name="q9" value="a"> <span id="q9a">HTML</span><br>
+    <input type="radio" name="q9" value="b"> <span id="q9b">CSS</span><br>
+    <input type="radio" name="q9" value="c"> <span id="q9c">Python</span><br>
+    <div id="ans9"></div>
+
+    <!-- Question 10 -->
+    <p>10. What does CPU stand for?</p>
+    <input type="radio" name="q10" value="a"> <span id="q10a">Central Process Unit</span><br>
+    <input type="radio" name="q10" value="b"> <span id="q10b">Central Processing Unit</span><br>
+    <input type="radio" name="q10" value="c"> <span id="q10c">Computer Personal Unit</span><br>
+    <div id="ans10"></div>
+
+    <br>
+    <button onclick="checkAnswers()">Submit</button>
+    <h3 id="score"></h3>
+    <a href="home.php" class="logout"> Home</a>
+  </div>
+
+  <script>
+    let submitted = false;
+    function checkAnswers() {
+      if (submitted) {
+        alert("You can't edit after submitting!");
+        return;
+      }
+
+      let score = 0;
+
+      // Q1
+      let q1 = document.getElementsByName("q1");
+      let ans1 = document.getElementById("ans1");
+      ans1.innerHTML = "";
+      if (q1[2].checked) { document.getElementById("q1c").style.color = "green"; document.getElementById("q1c").style.fontWeight = "bold"; score++; }
+      else { ans1.innerHTML = "Correct answer: H₂O"; }
+
+      // Q2
+      let q2 = document.getElementsByName("q2");
+      let ans2 = document.getElementById("ans2");
+      ans2.innerHTML = "";
+      if (q2[1].checked) { document.getElementById("q2b").style.color = "green"; document.getElementById("q2b").style.fontWeight = "bold"; score++; }
+      else { ans2.innerHTML = "Correct answer: Albert Einstein"; }
+
+      // Q3
+      let q3 = document.getElementsByName("q3");
+      let ans3 = document.getElementById("ans3");
+      ans3.innerHTML = "";
+      if (q3[1].checked) { document.getElementById("q3b").style.color = "green"; document.getElementById("q3b").style.fontWeight = "bold"; score++; }
+      else { ans3.innerHTML = "Correct answer: Saturn"; }
+
+      // Q4
+      let q4 = document.getElementsByName("q4");
+      let ans4 = document.getElementById("ans4");
+      ans4.innerHTML = "";
+      if (q4[1].checked) { document.getElementById("q4b").style.color = "green"; document.getElementById("q4b").style.fontWeight = "bold"; score++; }
+      else { ans4.innerHTML = "Correct answer: Cerebellum"; }
+
+      // Q5
+      let q5 = document.getElementsByName("q5");
+      let ans5 = document.getElementById("ans5");
+      ans5.innerHTML = "";
+      if (q5[0].checked) { document.getElementById("q5a").style.color = "green"; document.getElementById("q5a").style.fontWeight = "bold"; score++; }
+      else { ans5.innerHTML = "Correct answer: 300,000 km/s"; }
+
+      // Q6
+      let q6 = document.getElementsByName("q6");
+      let ans6 = document.getElementById("ans6");
+      ans6.innerHTML = "";
+      if (q6[0].checked) { document.getElementById("q6a").style.color = "green"; document.getElementById("q6a").style.fontWeight = "bold"; score++; }
+      else { ans6.innerHTML = "Correct answer: Alexander Graham Bell"; }
+
+      // Q7
+      let q7 = document.getElementsByName("q7");
+      let ans7 = document.getElementById("ans7");
+      ans7.innerHTML = "";
+      if (q7[1].checked) { document.getElementById("q7b").style.color = "green"; document.getElementById("q7b").style.fontWeight = "bold"; score++; }
+      else { ans7.innerHTML = "Correct answer: Carbon Dioxide"; }
+
+      // Q8
+      let q8 = document.getElementsByName("q8");
+      let ans8 = document.getElementById("ans8");
+      ans8.innerHTML = "";
+      if (q8[2].checked) { document.getElementById("q8c").style.color = "green"; document.getElementById("q8c").style.fontWeight = "bold"; score++; }
+      else { ans8.innerHTML = "Correct answer: Mitochondria"; }
+
+      // Q9
+      let q9 = document.getElementsByName("q9");
+      let ans9 = document.getElementById("ans9");
+      ans9.innerHTML = "";
+      if (q9[1].checked) { document.getElementById("q9b").style.color = "green"; document.getElementById("q9b").style.fontWeight = "bold"; score++; }
+      else { ans9.innerHTML = "Correct answer: CSS"; }
+
+      // Q10
+      let q10 = document.getElementsByName("q10");
+      let ans10 = document.getElementById("ans10");
+      ans10.innerHTML = "";
+      if (q10[1].checked) { document.getElementById("q10b").style.color = "green"; document.getElementById("q10b").style.fontWeight = "bold"; score++; }
+      else { ans10.innerHTML = "Correct answer: Central Processing Unit"; }
+
+      document.getElementById("score").innerHTML = "Your Score: " + score + "/10";
+      submitted = true;
+    }
+  </script>
+</body>
+
+</html>
